@@ -1,0 +1,11 @@
+{
+  "name": "Smart_Contract",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "hardhat": "^2.22.5",
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "typescript": "~5.8.0",
+    "chai": "^4.3.10"
+  }
+}

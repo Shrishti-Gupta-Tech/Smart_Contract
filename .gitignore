@@ -1,0 +1,32 @@
+# Hardhat files
+cache/
+artifacts/
+typechain-types/
+coverage/
+coverage.json
+
+# Node
+node_modules/
+dist/
+bundle/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
+
+# System
+.DS_Store
+*.log
+
+# Hardhat deployment
+deployments/
+
+# Test output
+test-results/
+gas-report.txt
